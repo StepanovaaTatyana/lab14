@@ -1,4 +1,4 @@
-package lab14;
+package ArrayEntry;
 
 public interface IEntry {
     int getKey();
