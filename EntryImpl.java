@@ -1,9 +1,9 @@
-package lab14;
+package ArrayEntry;
 
-public class EntryImpl implements IEntry{
+public class EntryImpl implements IEntry {
     private int key;
     private String value;
-    public EntryImpl(int key,String value){
+    public EntryImpl(int key, String value){
         this.key = key;
         this.value = value;
     }

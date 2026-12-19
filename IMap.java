@@ -1,4 +1,7 @@
-package lab14;
+package ArrayEntry;
+
+import lab14.EmptyMapException;
+import lab14.KeyNotFoundException;
 
 public interface IMap {
     void put(int key,String value);
